@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://containers.sasupply.cn/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://containers.sasupply.cn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://containers.sasupply.cn/"/>
+  </url>
+  <url>
+    <loc>https://containers.sasupply.cn/insights/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://containers.sasupply.cn/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://containers.sasupply.cn/insights/"/>
+  </url>
+  <url>
+    <loc>https://containers.sasupply.cn/insights/eu-2024-3190-tritan-ppsu-gn-pan-spec-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://containers.sasupply.cn/insights/eu-2024-3190-tritan-ppsu-gn-pan-spec-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://containers.sasupply.cn/insights/eu-2024-3190-tritan-ppsu-gn-pan-spec-guide/"/>
+  </url>
+  <url>
+    <loc>https://containers.sasupply.cn/insights/food-container-lfgb-fda-eu-migration-qc-dossier/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://containers.sasupply.cn/insights/food-container-lfgb-fda-eu-migration-qc-dossier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://containers.sasupply.cn/insights/food-container-lfgb-fda-eu-migration-qc-dossier/"/>
+  </url>
+  <url>
+    <loc>https://containers.sasupply.cn/insights/nested-food-container-40hq-cbm-loading-plan/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://containers.sasupply.cn/insights/nested-food-container-40hq-cbm-loading-plan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://containers.sasupply.cn/insights/nested-food-container-40hq-cbm-loading-plan/"/>
   </url>
 </urlset>
